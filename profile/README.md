@@ -8,8 +8,6 @@ ULOL은 실내공간 모델을 **분류하고, 색상을 입히고, 검수하고
 
 ---
 
-## 모델은 이렇게 흘러갑니다
-
 | 순서 | 프로젝트 | 하는 일 |
 | --- | --- | --- |
 | 01 · 분류 | [Tag Helper](https://github.com/UlolSkpProject/Tag_Helper) | 시설 유형·객체 분류·층을 선택해 TAG를 계산하고 Outliner 계층을 정리합니다. |
